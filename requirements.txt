@@ -1,0 +1,11 @@
+
+pyspark==3.5.7
+pandas
+pyarrow
+faker
+python-dotenv
+google-cloud-storage
+google-cloud-bigquery
+google-cloud-bigquery-storage
+google-auth==2.40.3
+pytest

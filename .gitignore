@@ -1,0 +1,41 @@
+
+# Python environments
+.venv/
+.venv311/
+venv/
+__pycache__/
+*.py[cod]
+
+# Secrets and credentials
+.env
+.env.*
+!.env.example
+*service-account*.json
+*credentials*.json
+application_default_credentials.json
+
+# Logs and temporary files
+logs/
+*.log
+tmp/
+temp/
+
+# Spark output and checkpoints
+spark-warehouse/
+metastore_db/
+.derby/
+checkpoints/
+*.crc
+
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Python test cache
+.pytest_cache/
+.coverage
+htmlcov/
+# Project data and generated Spark output
+/data/
